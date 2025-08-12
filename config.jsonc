@@ -1,0 +1,14 @@
+{
+  "mod": "ctrl+alt",
+  "layout": "bsp",
+  "margin": {
+    "top": 10,
+    "bottom": 10,
+    "left": 10,
+    "right": 10
+  },
+  "gaps": {
+    "inner": 8,
+    "outer": 6
+  }
+}
